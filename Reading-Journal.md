@@ -1,0 +1,1 @@
+This is my reading journal from Code Fellows 401 JavaScript track 
