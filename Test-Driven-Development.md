@@ -1,6 +1,6 @@
-####These are a few of the things from tonights reading that 
+These are a few things that I learned from the reading last night that I either want to keep in mind moving forward as a developer or explore. 
 
-###Writing maintainable code relies on the following:
+### Writing maintainable code relies on the following:
 
 1. Reproducible builds, can someone who isn't you pick up your code and run it? Can you run it a year later?
 
@@ -12,4 +12,7 @@
 
 These four 
 
-###HTTP Module in Node
+### HTTP Module in Node ELOQUENT JAVASCRIPT CH.20
+"A central module in Node that provides the functionality for running HTTP servers and running HTTP requests."
+
+**request** and **response** are objects that represent the input and output data. 
