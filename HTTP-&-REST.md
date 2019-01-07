@@ -6,9 +6,9 @@ Client initiates a request by asking the server for something
 Requests are sent via **URL** -> Uniform Resource Locators
 
 Request commands 
-* Post -> **creates** a new resource and carries it to the new location.
+* Post -> **creates** a new resource and carries it to the new location. HTML form takes a Action =(page being posted to) Method=(Post)
 * Get -> **fetch/read** the thing exists and can be located with the url, go get it!
-* Put -> **update** an existing resource
+* Put -> **update** an existing resource. You can't make a put request from a form like you can with a post
 * Delete -> **delete** an existing resource
 ### CRUD
 
@@ -32,6 +32,19 @@ Request commands
    * 503 "Service Unavailable: An internal system on the server has failed or the server is overloaded. 
 
 ________________________________________________________________________________________________________
+
+### API Application Program Interface 
+
+Api is a messenger between running software. Clients format requests to bring back specific data that meets the formatting of the API they are accessing.
+
+### Representational State Transfer -> REST
+Operates and relies on a stateless protocol -> HTTP
+Can be used by any programming language 
+
+### Endpoints 
+The URL that the http requests are sent to ex: https://github.com/caityheath.
+You can use the same URL but it must be used on different request commands. 
+
 
 ### Citations
 podila, pavan. “HTTP: The Protocol Every Web Developer Must Know - Part 1.” Code Envato Tuts , 8 Apr. 18, [code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177](code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177).
