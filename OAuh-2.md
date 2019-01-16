@@ -22,4 +22,3 @@ The person giving access to their account
 3. A request which contains the code is sent to the Token Server, the Token Server responds with the token. 
 4. A request header is sent to the the "Service" api with the token and query in the header. The Service responds with an object containing the data requested.  
 
-
