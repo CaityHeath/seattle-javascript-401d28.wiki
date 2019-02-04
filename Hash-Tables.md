@@ -11,3 +11,10 @@ Hashing should always be deterministic. Meaning that there cannot be any ounce o
 
 ### Collisions 
 One or more key hashes to the same index. If this happens it can be resolved by storing the key value pair as a node in a linked list. Indices in a hashmap are often referred to as buckets for this reason. 
+
+
+### Methods
+add() -> Used when adding a new key/value pair to a hash table, sends the key to be hashed and adds the key/value pair to the index returned form the hashing. 
+find() -> Takes a key, gets the hash and goes to the index location returned from the hash. 
+contains() -> Takes a key and returns a boolean on whether the key exists in the hashtable. 
+getHash() -> Takes a key as a string, runs the hashing algorithm and then returns an index where the key/value pair should be 
