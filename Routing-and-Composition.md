@@ -11,3 +11,7 @@ Life stages of a component are as follows:
 ## Higher-Order Components 
 "HOCs allow us to do abstract shared logic between components in a single overarching component"
 Authorization would be a good implementation of HOC
+
+
+## React Context
+Global state for components. You can assign an objects state to be the same as the wrapper components state which is a way of giving global context to the the child component.  
