@@ -9,8 +9,8 @@ The only way to change the state is to dispatch an action to the reducer.
 
 
 Principles of Redux
-**The store keeps state intact in one place!**
-**State is read-only**
+**The store keeps state intact in one place!**<br>
+**State is read-only**<br>
 **"To specify how the state tree is transformed by action, you write pure reducers"**
 
 Big React players => store, reducer and an action
