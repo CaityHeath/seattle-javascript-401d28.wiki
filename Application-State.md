@@ -8,7 +8,7 @@ You get your money from the vault - the vault is the** Redux store**
 The only way to change the state is to dispatch an action to the reducer. 
 
 
-Principles of Redux
+Principles of Redux<br>
 **The store keeps state intact in one place!**<br>
 **State is read-only**<br>
 **"To specify how the state tree is transformed by action, you write pure reducers"**
