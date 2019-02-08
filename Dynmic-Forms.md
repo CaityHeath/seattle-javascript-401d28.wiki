@@ -16,8 +16,10 @@ Lecture by Luke Wroblewski
     * Fastest checkout experience for users.
     * Didn't enhance overall UX but didn't negatively impact experience either...which is remarkable for a new model that users aren't familiar with. The impact is usually negative to a new pattern. 
 --- 
+
 Dynamic inline forms allow you to make things faster
 Multi-section things can all go on one page without risking adverse UX
+
 ---
 ### Keep in mind 
 * Any questions asked on a form require the customer to 
