@@ -39,5 +39,8 @@ SO be intentional about every question asked on a form
 ### Structuring a Form with Redux
 Create a form container it contains all of the things that you would want to retrieve from a form in state. The form component has event handlers for form events. Each input then has its own component
 
+#### Resources 
+[Modern Web Form Design](https://channel9.msdn.com/Events/MIX/MIX10/EX03)
+[Redux Forms](https://redux-form.com/8.1.0/)
 #### Lecture Notes
 [click here](https://www.evernote.com/shard/s633/client/snv?noteGuid=5d06353c-ba05-46b4-870b-dae1e24dcdeb&noteKey=6ef1dde0d7d94c24&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs633%2Fsh%2F5d06353c-ba05-46b4-870b-dae1e24dcdeb%2F6ef1dde0d7d94c24&title=Redux)
