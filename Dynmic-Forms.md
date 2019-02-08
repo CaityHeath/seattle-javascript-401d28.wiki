@@ -40,7 +40,7 @@ SO be intentional about every question asked on a form
 Create a form container it contains all of the things that you would want to retrieve from a form in state. The form component has event handlers for form events. Each input then has its own component
 
 #### Resources 
-[Modern Web Form Design](https://channel9.msdn.com/Events/MIX/MIX10/EX03)
+[Modern Web Form Design](https://channel9.msdn.com/Events/MIX/MIX10/EX03) <br>
 [Redux Forms](https://redux-form.com/8.1.0/)
 
 
