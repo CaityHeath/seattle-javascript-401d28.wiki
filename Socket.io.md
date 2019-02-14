@@ -61,4 +61,4 @@ socket.on("incoming", payload => this.updateWords(payload));
 ```
 
 The client side connects its socket to the yakker-server. Now if they pass events that the other could register, they will hear each other and it will fire off an event. 
-In this case the method `updateWords(payload)` is sending what ever the user enters into a form field to the server to be broadcasted to everyone subscribed and listening. 
+In this case the method `updateWords(payload)` is sending what ever the user enters into a form field to the server to be broadcasted to everyone subscribed and listening in the troll namespace. 
