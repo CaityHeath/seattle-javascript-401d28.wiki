@@ -34,7 +34,7 @@ io.on('connection', socket => {
 
 ```
 
-The socket is listening for troll and broadcasting the emit event. 
+The socket is listening for troll and broadcasting the emit event 'incoming'. 
 Now we can set up socket.io on the client
 
 ### Socket.io on the Client
